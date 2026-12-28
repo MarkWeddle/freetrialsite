@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://freetrialsite.com/sitemap.xml
